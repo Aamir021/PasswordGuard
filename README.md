@@ -111,3 +111,15 @@ GitHub: [Aamir021](https://github.com/Aamir021)
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
+
+---
+
+## 📸 Project Screenshots
+
+### PasswordGuard – Home Interface
+![PasswordGuard Home](docs/screenshots/img1.png)
+
+### PasswordGuard – Password Analysis
+![PasswordGuard Analysis](docs/screenshots/img2.png)
+
+---
